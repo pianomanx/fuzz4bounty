@@ -1146,3 +1146,5 @@
 /wp-login.php?action=members_rescue
 {{loginpath}}?robots=1
 /wp-content/plugins/wp-graphql-content-blocks/readme.txt
+/?rest_route=/download-monitor/v1/user_reports
+/?postie=get-mail

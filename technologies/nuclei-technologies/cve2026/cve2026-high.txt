@@ -91,3 +91,6 @@
 /bird?q=x
 /traceroute?q=--help
 /api/instance-info
+/?postie=get-mail
+/config/dump
+/operations/stat

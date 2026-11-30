@@ -201,3 +201,7 @@
 /api/info
 /api/connection
 /api/instance-info
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config
+/?rest_route=/download-monitor/v1/user_reports
+/?postie=get-mail

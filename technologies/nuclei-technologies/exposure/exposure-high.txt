@@ -453,3 +453,4 @@
 /status
 /api/info
 /api/connection
+/?postie=get-mail

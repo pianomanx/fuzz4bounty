@@ -529,3 +529,8 @@
 /api/instance-info
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
 /web/info.html
+/lnd-rest/btc/v1/getinfo
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config
+/?rest_route=/download-monitor/v1/user_reports
+/?postie=get-mail

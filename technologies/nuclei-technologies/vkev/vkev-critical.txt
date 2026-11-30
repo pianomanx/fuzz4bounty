@@ -396,3 +396,6 @@
 /index.php?option=com_virtuemart&view=../../../nonexistent&tmpl=component
 /index.php?option=com_virtuemart&view=../../../configuration&tmpl=component
 /m/
+/static/plugins/ep_etherpad-lite/static/..%5C..%5C..%5C..%5C..%5C..%5C..%5Cetc/passwd
+/lnd-rest/btc/v1/getinfo
+/services/Version?method=getVersion

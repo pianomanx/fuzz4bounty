@@ -14,3 +14,4 @@
 /jmx-console/
 /jbossmq-httpil/HTTPServerILServlet
 /ui/login
+/services/Version?method=getVersion

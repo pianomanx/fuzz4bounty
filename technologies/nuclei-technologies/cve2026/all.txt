@@ -278,3 +278,10 @@
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
 /info
 /web/info.html
+/lnd-rest/btc/v1/getinfo
+/services/Version?method=getVersion
+/?postie=get-mail
+/config/dump
+/operations/stat
+/{{rand_base(8)}}
+/{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd

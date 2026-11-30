@@ -2450,3 +2450,13 @@
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
 /info
 /web/info.html
+/lnd-rest/btc/v1/getinfo
+/services/Version?method=getVersion
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config
+/?rest_route=/download-monitor/v1/user_reports
+/?postie=get-mail
+/config/dump
+/operations/stat
+/{{rand_base(8)}}
+/{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
