@@ -958,3 +958,7 @@
 /wp-content/plugins/wp-graphql-content-blocks/readme.txt
 /?rest_route=/download-monitor/v1/user_reports
 /?postie=get-mail
+/?mappress=embed&mapid={{mapid}}&otype=user&oid=1
+/wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
+/?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
+/wp-json/learnpress/v1/courses/verify-receipt

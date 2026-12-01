@@ -82,3 +82,7 @@
 /web/info.html
 /{{rand_base(8)}}
 /{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+/?mappress=embed&mapid={{mapid}}&otype=user&oid=1
+/wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
+/?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
+/wp-json/learnpress/v1/courses/verify-receipt

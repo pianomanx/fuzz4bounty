@@ -94,3 +94,5 @@
 /?postie=get-mail
 /config/dump
 /operations/stat
+/api/config.json
+/api/plugins.json?debug=1&with_config=yes

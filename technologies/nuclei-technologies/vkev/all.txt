@@ -942,3 +942,7 @@
 /lnd-rest/btc/v1/getinfo
 /services/Version?method=getVersion
 /?rest_route=/download-monitor/v1/user_reports
+/{{to_lower(rand_text_alpha(8))}}
+/.git/config
+/{{rand_base(8)}}
+/{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd

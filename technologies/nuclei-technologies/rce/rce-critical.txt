@@ -268,3 +268,7 @@
 /index.php?option=com_virtuemart&view=../../../nonexistent&tmpl=component
 /index.php?option=com_virtuemart&view=../../../configuration&tmpl=component
 /services/Version?method=getVersion
+/socket.io/?EIO=4&transport=polling&t=nuclei1
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei2
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei3
+/socket.io/?EIO=4&transport=polling&sid={{sid}}&t=nuclei4

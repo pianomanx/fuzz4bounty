@@ -285,3 +285,9 @@
 /operations/stat
 /{{rand_base(8)}}
 /{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+/api/config.json
+/api/plugins.json?debug=1&with_config=yes
+/?mappress=embed&mapid={{mapid}}&otype=user&oid=1
+/wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
+/?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
+/wp-json/learnpress/v1/courses/verify-receipt

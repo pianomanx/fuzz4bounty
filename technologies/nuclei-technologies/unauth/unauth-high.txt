@@ -205,3 +205,5 @@
 /.git/config
 /?rest_route=/download-monitor/v1/user_reports
 /?postie=get-mail
+/api/config.json
+/api/plugins.json?debug=1&with_config=yes
