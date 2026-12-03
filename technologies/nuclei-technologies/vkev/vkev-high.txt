@@ -328,3 +328,5 @@
 /?rest_route=/download-monitor/v1/user_reports
 /{{to_lower(rand_text_alpha(8))}}
 /.git/config
+/feed/
+/api/v1/version

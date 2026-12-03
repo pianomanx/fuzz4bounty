@@ -896,3 +896,5 @@
 /api/2.1/unity-catalog/catalogs
 /api/info
 /api/connection
+/{{candidate_path}}
+/.web/

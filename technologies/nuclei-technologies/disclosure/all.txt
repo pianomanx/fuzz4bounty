@@ -233,3 +233,5 @@
 /wp-json/yoast/v1/get_head?url={{RootURL}}/
 /wp-content/plugins/kirki/readme.txt
 /?rest_route=/download-monitor/v1/user_reports
+/api/v3.1/faqs
+/api/v4.0/faqs

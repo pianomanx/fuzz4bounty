@@ -291,3 +291,9 @@
 /wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
 /?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
 /wp-json/learnpress/v1/courses/verify-receipt
+/api/stats/overall?timeRange=7d&id=pg_class%22%20CROSS%20JOIN%20(SELECT%20CURRENT_DATE%20AS%20day,%20CAST(md5(%27{{num}}%27)%20AS%20int)%20AS%20pv,%200%20AS%20traffic)%20%22z
+/feed/
+/cards/_static_/../../../../../../../../../../../../etc/passwd
+/local/custom_ui/../../../../../../../../../../../../etc/passwd
+/api/v3.1/faqs
+/api/v4.0/faqs

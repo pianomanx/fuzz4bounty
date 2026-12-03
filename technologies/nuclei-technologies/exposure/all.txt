@@ -1590,3 +1590,6 @@
 /?mappress=embed&mapid={{mapid}}&otype=user&oid=1
 /wp-json/ultimate-security-for-woocommerce/v1/get-admin-emails
 /?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
+/{{candidate_path}}
+/api/v3.1/faqs
+/api/v4.0/faqs

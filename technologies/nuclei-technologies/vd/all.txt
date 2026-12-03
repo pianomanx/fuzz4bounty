@@ -4,3 +4,4 @@
 /dana-na/nc/nc_gina_ver.txt
 /cucm-uds/version
 /m/
+/api/v1/version

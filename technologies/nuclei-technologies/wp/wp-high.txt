@@ -105,3 +105,4 @@
 /wp-json/wp/v2/pages?search=bookit&per_page=20&order=asc&orderby=date
 /wp-json/wp/v2/posts?search=bookit&per_page=20&order=asc&orderby=date
 /?rest_route=/download-monitor/v1/user_reports
+/feed/

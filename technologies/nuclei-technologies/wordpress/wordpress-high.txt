@@ -185,3 +185,4 @@
 /wp-json/wp/v2/posts?search=bookit&per_page=20&order=asc&orderby=date
 /?rest_route=/download-monitor/v1/user_reports
 /?postie=get-mail
+/feed/
