@@ -186,3 +186,6 @@
 /?rest_route=/download-monitor/v1/user_reports
 /?postie=get-mail
 /feed/
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}

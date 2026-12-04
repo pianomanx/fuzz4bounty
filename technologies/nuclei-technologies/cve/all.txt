@@ -2480,3 +2480,6 @@
 /local/custom_ui/../../../../../../../../../../../../etc/passwd
 /api/v3.1/faqs
 /api/v4.0/faqs
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}

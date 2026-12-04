@@ -150,3 +150,6 @@
 /wp-json/wp/v2/posts?search=bookit&per_page=20&order=asc&orderby=date
 /?rest_route=/download-monitor/v1/user_reports
 /?postie=get-mail
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}

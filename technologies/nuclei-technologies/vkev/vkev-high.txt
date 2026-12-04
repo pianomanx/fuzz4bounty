@@ -330,3 +330,4 @@
 /.git/config
 /feed/
 /api/v1/version
+/config.dat

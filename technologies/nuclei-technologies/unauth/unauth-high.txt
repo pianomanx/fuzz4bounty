@@ -208,3 +208,6 @@
 /api/config.json
 /api/plugins.json?debug=1&with_config=yes
 /.web/
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}
