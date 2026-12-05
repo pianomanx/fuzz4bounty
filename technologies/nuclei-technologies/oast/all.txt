@@ -108,3 +108,4 @@
 /api/auth/remotefacilityuser?baseurl=http://{{interactsh-url}}&username={{randstr}}&facility={{randstr}}
 /config/dump
 /operations/stat
+/de2api/dekey
