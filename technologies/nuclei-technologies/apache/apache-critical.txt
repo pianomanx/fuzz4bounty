@@ -17,3 +17,4 @@
 /tika
 /version
 /services/Version?method=getVersion
+/roller-ui/login.rol

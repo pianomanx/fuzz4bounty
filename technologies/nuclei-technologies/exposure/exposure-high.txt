@@ -457,3 +457,4 @@
 /api/config.json
 /api/plugins.json?debug=1&with_config=yes
 /{{candidate_path}}
+/api/v1/database/export

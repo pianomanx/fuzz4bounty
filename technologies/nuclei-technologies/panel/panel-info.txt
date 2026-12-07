@@ -862,3 +862,4 @@
 /api/heartbeat
 /api/v1/version
 /.web/
+/app/
