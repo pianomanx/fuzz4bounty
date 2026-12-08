@@ -179,3 +179,5 @@
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
 /web/info.html
 /?mappress=embed&mapid={{mapid}}&otype=user&oid=1
+/api/studies
+/0/data/queues.json

@@ -1,1 +1,2 @@
 /roller-ui/login.rol
+/xmlrpc.php

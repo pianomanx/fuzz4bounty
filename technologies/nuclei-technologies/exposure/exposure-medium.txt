@@ -433,3 +433,6 @@
 /?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
 /api/v3.1/faqs
 /api/v4.0/faqs
+/dashboard
+/api/studies
+/0/data/queues.json

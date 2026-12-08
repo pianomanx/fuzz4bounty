@@ -899,3 +899,6 @@
 /{{candidate_path}}
 /.web/
 /api/v1/database/export
+/onboarding
+/api/studies
+/0/data/queues.json

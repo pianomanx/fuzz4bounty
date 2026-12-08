@@ -435,3 +435,4 @@
 /v3/api/
 /.web/
 /api/system
+/api/info

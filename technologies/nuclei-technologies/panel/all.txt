@@ -915,3 +915,4 @@
 /api/v1/version
 /.web/
 /app/
+/api/info

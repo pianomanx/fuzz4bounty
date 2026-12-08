@@ -1594,3 +1594,6 @@
 /api/v3.1/faqs
 /api/v4.0/faqs
 /api/v1/database/export
+/onboarding
+/api/studies
+/0/data/queues.json
