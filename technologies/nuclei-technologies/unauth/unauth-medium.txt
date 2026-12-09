@@ -181,3 +181,5 @@
 /?mappress=embed&mapid={{mapid}}&otype=user&oid=1
 /api/studies
 /0/data/queues.json
+/api/main
+/api/nodes/{{task_id}}

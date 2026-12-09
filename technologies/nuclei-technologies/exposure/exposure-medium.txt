@@ -436,3 +436,5 @@
 /dashboard
 /api/studies
 /0/data/queues.json
+/api/main
+/api/nodes/{{task_id}}
