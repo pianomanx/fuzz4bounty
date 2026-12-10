@@ -460,3 +460,4 @@
 /api/v1/database/export
 /onboarding
 /silk/
+/api/v1/version

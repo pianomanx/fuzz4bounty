@@ -7,3 +7,5 @@
 /list_personalities?category=../..
 /api/healthz
 /api/agents
+
+/api/v1/version
