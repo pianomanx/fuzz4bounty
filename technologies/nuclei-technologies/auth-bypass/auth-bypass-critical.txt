@@ -86,3 +86,4 @@
 /auth-status
 /
 /api/v1/version
+/AdminPage/conf/runCmd?cmd=id

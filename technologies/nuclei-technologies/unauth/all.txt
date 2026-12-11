@@ -560,3 +560,4 @@
 /silk/
 /api/main
 /api/nodes/{{task_id}}
+/AdminPage/conf/runCmd?cmd=id

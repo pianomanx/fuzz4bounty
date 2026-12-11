@@ -147,3 +147,4 @@
 /v1/onboarding/config?token=
 /backend/v1/onboarding/config?token=
 /api/v1/version
+/AdminPage/conf/runCmd?cmd=id
