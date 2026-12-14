@@ -1156,3 +1156,7 @@
 /?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
 /?page_id={{pageid}}
 /wp-json/tribe/events/v1/events?per_page=1&status=publish
+/wp-content/plugins/quick-adsense-reloaded/readme.txt
+/?status=success&ad_slot_id=1&user_id=1&refId=0
+/?status=success&ad_slot_id=1&user_id=1&refId=%28SELECT%20SLEEP%285%29%29
+/robots.txt

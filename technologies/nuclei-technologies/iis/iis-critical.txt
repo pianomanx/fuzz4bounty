@@ -1,1 +1,3 @@
 /CMSPages/Staging/SyncServer.asmx/ProcessSynchronizationTaskData
+
+/%3f

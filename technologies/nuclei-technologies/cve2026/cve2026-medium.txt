@@ -88,3 +88,4 @@
 /wp-json/learnpress/v1/courses/verify-receipt
 /api/v3.1/faqs
 /api/v4.0/faqs
+/robots.txt

