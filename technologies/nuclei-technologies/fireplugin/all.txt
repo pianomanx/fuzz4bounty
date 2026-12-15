@@ -1,0 +1,3 @@
+/wp-content/plugins/firebox/readme.txt
+/?s=%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D
+/search/%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D/

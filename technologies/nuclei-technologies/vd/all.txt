@@ -5,3 +5,4 @@
 /cucm-uds/version
 /m/
 /api/v1/version
+/cas/login

@@ -1,0 +1,2 @@
+/@vite/client
+/@id/__vite-browser-external:{{marker}}%60

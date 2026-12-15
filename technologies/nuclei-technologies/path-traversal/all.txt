@@ -10,3 +10,6 @@
 /static/plugins/ep_etherpad-lite/static/..%5C..%5C..%5C..%5C..%5C..%5C..%5Cetc/passwd
 /assets/images/%2e%2e/%2e%2e/vendor/symfony/error-handler/Resources/assets/images/symfony-logo.svg
 /m/
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import

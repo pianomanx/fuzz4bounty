@@ -1,2 +1,4 @@
 /model/info
 /guardrails/test_custom_code
+/public/model_hub/info
+/public/mcp_hub

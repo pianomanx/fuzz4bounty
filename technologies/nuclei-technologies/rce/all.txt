@@ -347,3 +347,7 @@
 /solr/admin/configs?action=UPLOAD&name={{cfgname}}
 /solr/admin/configs?action=LIST&wt=json&omitHeader=true
 /%3f
+/@vite/client
+/@id/__vite-browser-external:{{marker}}%60
+/faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
+/cas/login

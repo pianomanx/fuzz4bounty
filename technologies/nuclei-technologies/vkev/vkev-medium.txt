@@ -239,3 +239,8 @@
 /o/blogs-web/blogs/entry_cover_image_caption.jsp?coverImageURL=%22%3E%3Cscript%3Ealert(document.domain)%3C%2Fscript%3E
 /index.php?title=Special:Ask&q=%5B%5BText%3A%3A{{url_encode(payload)}}%5D%5D&debug=1
 /w/index.php?title=Special:Ask&q=%5B%5BText%3A%3A{{url_encode(payload)}}%5D%5D&debug=1
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import
+/public/model_hub/info
+/public/mcp_hub

@@ -1584,3 +1584,6 @@
 /info
 /web/info.html
 :4040/jobs/?\
+/api/v1/tenants/current
+/api/v1/consolidated-api/view
+/api/v1/users/features

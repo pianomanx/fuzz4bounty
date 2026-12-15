@@ -5,3 +5,4 @@
 /wp-content/plugins/events-manager/em-functions.php
 /wp-content/plugins/events-manager/widgets/em-events.php
 /wp-content/plugins/events-manager/admin/em-admin.php
+/?em_ajax=1&ajaxCalendar=1&calendar_size=large&calendar_event_style=pill&empty_months=0&format={{marker}}%23_CONTACTMETA%7Brich_editing%7D{{marker}}

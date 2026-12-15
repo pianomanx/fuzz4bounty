@@ -1600,3 +1600,7 @@
 /silk/
 /api/main
 /api/nodes/{{task_id}}
+/?em_ajax=1&ajaxCalendar=1&calendar_size=large&calendar_event_style=pill&empty_months=0&format={{marker}}%23_CONTACTMETA%7Brich_editing%7D{{marker}}
+/cas/login
+/public/model_hub/info
+/public/mcp_hub

@@ -87,3 +87,4 @@
 /
 /api/v1/version
 /AdminPage/conf/runCmd?cmd=id
+/api/v1/mcp/sse

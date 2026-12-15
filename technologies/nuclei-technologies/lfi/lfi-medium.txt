@@ -161,3 +161,6 @@
 /assets/images/%2e%2e/%2e%2e/vendor/symfony/error-handler/Resources/assets/images/symfony-logo.svg
 /{{rand_base(8)}}
 /{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import

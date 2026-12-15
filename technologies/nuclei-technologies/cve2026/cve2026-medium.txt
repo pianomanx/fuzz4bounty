@@ -89,3 +89,11 @@
 /api/v3.1/faqs
 /api/v4.0/faqs
 /robots.txt
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import
+/public/model_hub/info
+/public/mcp_hub
+/api/v1/tenants/current
+/api/v1/consolidated-api/view
+/api/v1/users/features

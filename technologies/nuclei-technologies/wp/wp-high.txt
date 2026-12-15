@@ -109,3 +109,4 @@
 /wp-content/plugins/link-library/readme.txt
 /?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
 /?page_id={{pageid}}
+/?em_ajax=1&ajaxCalendar=1&calendar_size=large&calendar_event_style=pill&empty_months=0&format={{marker}}%23_CONTACTMETA%7Brich_editing%7D{{marker}}

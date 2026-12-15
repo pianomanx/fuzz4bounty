@@ -1,0 +1,3 @@
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import

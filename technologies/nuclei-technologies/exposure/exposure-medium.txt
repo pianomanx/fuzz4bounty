@@ -438,3 +438,5 @@
 /0/data/queues.json
 /api/main
 /api/nodes/{{task_id}}
+/public/model_hub/info
+/public/mcp_hub

@@ -10,3 +10,7 @@
 /?%22%3E%3C/script%3E%3Cscript%3Ealert(document.domain)%3C/script%3E 
 /.env?raw??
 /etc/passwd?raw??
+/@vite/client
+/@id/__vite-browser-external:{{marker}}%60
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import

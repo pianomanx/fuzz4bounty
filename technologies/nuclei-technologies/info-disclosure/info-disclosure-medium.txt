@@ -6,3 +6,5 @@
 /?rest_route=/ultimate-security-for-woocommerce/v1/plugin-info
 /wp-json/ultimate-security-for-woocommerce/v1/options
 /?rest_route=/ultimate-security-for-woocommerce/v1/options
+/public/model_hub/info
+/public/mcp_hub
