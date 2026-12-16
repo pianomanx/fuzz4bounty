@@ -12,3 +12,5 @@
 
 /pluginManager/api/json?depth=1&tree=plugins[shortName,version,active]
 /user/login
+/admin/index.php?module=user/login
+/media/{{filename}}.phar

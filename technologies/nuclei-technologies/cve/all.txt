@@ -2526,3 +2526,5 @@
 /api/v1/tenants/current
 /api/v1/consolidated-api/view
 /api/v1/users/features
+/admin/index.php?module=user/login
+/media/{{filename}}.phar

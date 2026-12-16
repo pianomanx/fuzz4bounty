@@ -697,3 +697,4 @@
 /roller-ui/login.rol
 /roller/roller-ui/login.rol
 /v3/api/
+/-/static/ui-options.js

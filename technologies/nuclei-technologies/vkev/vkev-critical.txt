@@ -415,3 +415,15 @@
 /?status=success&ad_slot_id=1&user_id=1&refId=0
 /?status=success&ad_slot_id=1&user_id=1&refId=%28SELECT%20SLEEP%285%29%29
 /%3f
+/compliancepolicyelements.inc.php?search=True&searchField=antani
+/plugin
+/signalk/v2/api/resources/routes/..%2F..%2F..%2F..%2Fpackage.json
+/admin/index.php?module=user/login
+/media/{{filename}}.phar
+/@vite/client
+/@id/__vite-browser-external:{{marker}}%60
+/wp-content/plugins/firebox/readme.txt
+/?s=%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D
+/search/%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D/
+/wp-content/plugins/kirki/readme.txt
+/api/v1/mcp/sse

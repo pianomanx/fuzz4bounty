@@ -18,3 +18,5 @@
 /.yarn-integrity
 /npm-debug.log
 /assets/npm-debug.log
+/-/static/ui-options.js
+/

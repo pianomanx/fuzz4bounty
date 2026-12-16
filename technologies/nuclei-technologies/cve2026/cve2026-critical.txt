@@ -123,3 +123,6 @@
 /search/%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D/
 /faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
 /api/v1/mcp/sse
+/admin/index.php?module=user/login
+/media/{{filename}}.phar
+/wp-content/plugins/kirki/readme.txt

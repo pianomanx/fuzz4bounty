@@ -171,3 +171,5 @@
 /@vite/client
 /@fs/etc/hosts
 /@fs/etc/hosts?worker&import
+/admin/index.php?module=user/login
+/media/{{filename}}.phar

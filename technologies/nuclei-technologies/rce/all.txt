@@ -351,3 +351,5 @@
 /@id/__vite-browser-external:{{marker}}%60
 /faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
 /cas/login
+/admin/index.php?module=user/login
+/media/{{filename}}.phar

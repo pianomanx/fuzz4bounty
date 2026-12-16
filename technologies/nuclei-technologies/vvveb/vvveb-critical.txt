@@ -1,0 +1,2 @@
+/admin/index.php?module=user/login
+/media/{{filename}}.phar

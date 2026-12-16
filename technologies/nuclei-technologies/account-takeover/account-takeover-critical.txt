@@ -1,3 +1,4 @@
 /streampipes-backend/api/v2/auth/settings
 /streampipes-backend/api/openapi.json
 /en/login
+/wp-content/plugins/kirki/readme.txt
