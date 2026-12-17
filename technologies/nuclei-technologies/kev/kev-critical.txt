@@ -142,3 +142,5 @@
 /%3f
 /@vite/client
 /@id/__vite-browser-external:{{marker}}%60
+/cgi-bin/export-cgi?category=config&arg0=startup-config.conf
+{{endpoints}}
