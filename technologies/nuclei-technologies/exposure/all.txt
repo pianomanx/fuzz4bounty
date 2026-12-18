@@ -1604,3 +1604,5 @@
 /cas/login
 /public/model_hub/info
 /public/mcp_hub
+/?rest_route=/storeengine/v1/incoming-webhook
+/?rest_route=/storeengine/v1/webhook

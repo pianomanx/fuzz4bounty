@@ -3,3 +3,4 @@
 /ems/cgi-bin/ezrf_upgrade_images.cgi?op_type=deleteprogressfile&progressfile={{url_encode(progressfile)}}
 /login?redir=/ng
 /m/
+/api/v2.0/cmdb/system/admin

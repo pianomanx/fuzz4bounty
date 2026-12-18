@@ -88,3 +88,5 @@
 /api/v1/version
 /AdminPage/conf/runCmd?cmd=id
 /api/v1/mcp/sse
+/api/v2.0/cmdb/system/admin
+/fmi/xml/fmresultset.dtd

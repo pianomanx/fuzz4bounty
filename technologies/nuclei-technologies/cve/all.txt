@@ -2528,3 +2528,7 @@
 /api/v1/users/features
 /admin/index.php?module=user/login
 /media/{{filename}}.phar
+/api/v2.0/cmdb/system/admin
+/fmi/xml/fmresultset.dtd
+/?rest_route=/storeengine/v1/incoming-webhook
+/?rest_route=/storeengine/v1/webhook

@@ -126,3 +126,5 @@
 /admin/index.php?module=user/login
 /media/{{filename}}.phar
 /wp-content/plugins/kirki/readme.txt
+/api/v2.0/cmdb/system/admin
+/fmi/xml/fmresultset.dtd

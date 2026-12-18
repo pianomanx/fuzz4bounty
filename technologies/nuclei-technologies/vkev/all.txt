@@ -1008,3 +1008,6 @@
 /api/v1/tenants/current
 /api/v1/consolidated-api/view
 /api/v1/users/features
+/api/v2.0/cmdb/system/admin
+/wp-content/plugins/payment-gateway-pix-for-woocommerce/Includes/files/certs_c6/{{fname}}.crt
+/fmi/xml/fmresultset.dtd

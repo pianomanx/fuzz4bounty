@@ -144,3 +144,5 @@
 /@id/__vite-browser-external:{{marker}}%60
 /cgi-bin/export-cgi?category=config&arg0=startup-config.conf
 {{endpoints}}
+/api/v2.0/cmdb/system/admin
+/fmi/xml/fmresultset.dtd
