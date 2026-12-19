@@ -1011,3 +1011,5 @@
 /api/v2.0/cmdb/system/admin
 /wp-content/plugins/payment-gateway-pix-for-woocommerce/Includes/files/certs_c6/{{fname}}.crt
 /fmi/xml/fmresultset.dtd
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

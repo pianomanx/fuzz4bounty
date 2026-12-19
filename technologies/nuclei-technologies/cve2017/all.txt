@@ -87,3 +87,5 @@
 /typo3plugins/plugins/caddy/Resources/Public/JavaScript/e-payment/paymill/api/php/payment.php
 /
 /feed/
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

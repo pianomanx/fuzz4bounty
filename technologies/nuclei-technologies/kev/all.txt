@@ -236,3 +236,5 @@
 /o/blogs-web/blogs/entry_cover_image_caption.jsp?coverImageURL=%22%3E%3Cscript%3Ealert(document.domain)%3C%2Fscript%3E
 /api/v2.0/cmdb/system/admin
 /fmi/xml/fmresultset.dtd
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

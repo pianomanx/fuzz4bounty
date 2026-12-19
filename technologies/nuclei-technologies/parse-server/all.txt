@@ -1,1 +1,2 @@
 /parse/health
+/parse/classes/_SCHEMA/{{probe}}

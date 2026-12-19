@@ -28,3 +28,5 @@
 /wp-json/gutenkit/v1
 /admin/index.php?module=user/login
 /media/{{filename}}.phar
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

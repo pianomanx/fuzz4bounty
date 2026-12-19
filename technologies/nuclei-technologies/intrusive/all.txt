@@ -173,3 +173,4 @@
 /@fs/etc/hosts?worker&import
 /admin/index.php?module=user/login
 /media/{{filename}}.phar
+/parse/classes/_SCHEMA/{{probe}}

@@ -11,3 +11,5 @@
 /index.hsp?passwordExpired=yes&username=\\
 /index.hsp?passwordExpired=yes&domainName=\\
 /index.hsp?m=
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

@@ -2,3 +2,5 @@
 /robomongo.json
 /account/login
 /metrics
+/parse/health
+/parse/classes/_SCHEMA/{{probe}}
