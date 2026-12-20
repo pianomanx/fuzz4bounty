@@ -13,3 +13,5 @@
 /pnpm-lock.yaml
 /node_modules/.yarn-integrity
 /.yarn-integrity
+/-/static/ui-options.js
+/

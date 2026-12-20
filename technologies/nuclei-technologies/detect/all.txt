@@ -436,3 +436,4 @@
 /api/system
 /v3/api/
 /api/info
+/-/static/ui-options.js

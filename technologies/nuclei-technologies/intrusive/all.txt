@@ -165,3 +165,12 @@
 /?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
 /?page_id={{pageid}}
 /xmlrpc.php
+/wp-content/plugins/quick-adsense-reloaded/readme.txt
+/?status=success&ad_slot_id=1&user_id=1&refId=0
+/?status=success&ad_slot_id=1&user_id=1&refId=%28SELECT%20SLEEP%285%29%29
+/admin/index.php?module=user/login
+/media/{{filename}}.phar
+/parse/classes/_SCHEMA/{{probe}}
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import

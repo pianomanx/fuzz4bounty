@@ -1,1 +1,2 @@
 /admin-console/signin
+/fmi/xml/fmresultset.dtd

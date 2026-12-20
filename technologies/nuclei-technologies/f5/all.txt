@@ -9,3 +9,4 @@
 /pre/config.php?version=3.0
 
 /my.policy
+/

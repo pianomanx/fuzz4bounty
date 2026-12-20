@@ -139,3 +139,4 @@
 /wp-content/plugins/meta-box/readme.txt
 /login
 /pluginManager/api/json?depth=1&tree=plugins[shortName,version,active]
+/

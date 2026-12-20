@@ -1156,3 +1156,13 @@
 /?rest_route=/ultimate-security-for-woocommerce/v1/get-admin-emails
 /wp-json/learnpress/v1/courses/verify-receipt
 /wp-json/tribe/events/v1/events?per_page=1&status=publish
+/wp-content/plugins/quick-adsense-reloaded/readme.txt
+/?status=success&ad_slot_id=1&user_id=1&refId=0
+/?status=success&ad_slot_id=1&user_id=1&refId=%28SELECT%20SLEEP%285%29%29
+/wp-content/plugins/firebox/readme.txt
+/?s=%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D
+/search/%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D/
+/?em_ajax=1&ajaxCalendar=1&calendar_size=large&calendar_event_style=pill&empty_months=0&format={{marker}}%23_CONTACTMETA%7Brich_editing%7D{{marker}}
+/?rest_route=/storeengine/v1/incoming-webhook
+/?rest_route=/storeengine/v1/webhook
+/robots.txt

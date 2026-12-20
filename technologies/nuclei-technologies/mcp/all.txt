@@ -9,3 +9,6 @@
 /.vscode/mcp.json
 /api/healthz
 {{path}}
+/api/v1/mcp/sse
+/public/model_hub/info
+/public/mcp_hub

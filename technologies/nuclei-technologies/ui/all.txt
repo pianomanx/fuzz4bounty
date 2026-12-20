@@ -3,3 +3,4 @@
 :4040/jobs/
 /sapmc/sapmc.html
 /ui
+:4040/jobs/?\

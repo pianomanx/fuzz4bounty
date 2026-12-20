@@ -64,3 +64,6 @@
 /dana-na/auth/url_admin/welcome.cgi?type=inter
 /dana-na/nc/nc_gina_ver.txt
 /de2api/dekey
+/wp-content/plugins/quick-adsense-reloaded/readme.txt
+/?status=success&ad_slot_id=1&user_id=1&refId=0
+/?status=success&ad_slot_id=1&user_id=1&refId=%28SELECT%20SLEEP%285%29%29

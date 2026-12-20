@@ -88,3 +88,12 @@
 /api/v4.0/faqs
 /{{rand_base(8)}}
 /{{proxy}}/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+/robots.txt
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import
+/public/model_hub/info
+/public/mcp_hub
+/api/v1/tenants/current
+/api/v1/consolidated-api/view
+/api/v1/users/features

@@ -122,3 +122,10 @@
 /services/Version?method=getVersion
 /core/install.php
 /openidm/info/version
+/cgi-bin/export-cgi?category=config&arg0=startup-config.conf
+{{endpoints}}
+/@vite/client
+/@id/__vite-browser-external:{{marker}}%60
+/api/v2.0/cmdb/system/admin
+/%3f
+/fmi/xml/fmresultset.dtd

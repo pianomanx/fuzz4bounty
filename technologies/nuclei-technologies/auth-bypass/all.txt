@@ -148,3 +148,6 @@
 /backend/v1/onboarding/config?token=
 /AdminPage/conf/runCmd?cmd=id
 /api/v1/version
+/api/v2.0/cmdb/system/admin
+/fmi/xml/fmresultset.dtd
+/api/v1/mcp/sse

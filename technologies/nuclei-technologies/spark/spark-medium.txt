@@ -4,3 +4,4 @@
 /jobs/
 :4040/jobs/
 /lighter/api/configuration
+:4040/jobs/?\

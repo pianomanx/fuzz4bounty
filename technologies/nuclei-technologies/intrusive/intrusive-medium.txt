@@ -39,3 +39,6 @@
 /amr
 /eSCL/ScannerCapabilities
 /wp-json/gutenkit/v1
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import

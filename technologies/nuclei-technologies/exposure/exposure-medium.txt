@@ -438,3 +438,5 @@
 /dashboard
 /api/studies
 /0/data/queues.json
+/public/model_hub/info
+/public/mcp_hub

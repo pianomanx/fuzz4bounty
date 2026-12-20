@@ -5,3 +5,4 @@
 /
 /owa/
 /api/v1/version
+/cas/login

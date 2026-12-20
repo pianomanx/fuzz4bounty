@@ -1,1 +1,3 @@
 /_layouts/15/spinstall0.aspx
+
+/%3f

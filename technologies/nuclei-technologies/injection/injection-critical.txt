@@ -13,3 +13,4 @@
 /cgi-bin/admin.cgi?Command=sysCommand&Cmd={{cmd}}
 /scrm/crm/admin
 /
+/faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))

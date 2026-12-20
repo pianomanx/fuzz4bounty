@@ -1,1 +1,3 @@
 /model/info
+/public/model_hub/info
+/public/mcp_hub

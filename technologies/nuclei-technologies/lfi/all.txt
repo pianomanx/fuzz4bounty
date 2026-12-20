@@ -776,3 +776,8 @@
 /jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini
 /{{rand_text_alpha(10)}}
 /static/..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1
+/@vite/client
+/@fs/etc/hosts
+/@fs/etc/hosts?worker&import

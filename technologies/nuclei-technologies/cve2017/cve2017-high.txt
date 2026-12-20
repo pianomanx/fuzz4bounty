@@ -28,3 +28,5 @@
 /struts2-rest-showcase/orders/3
 /orders/3
 /cgi-bin/wapopen?B1=OK&NO=CAM_16&REFRESH_TIME=Auto_00&FILECAMERA=../../etc/passwd%00&REFRESH_HTML=auto.htm&ONLOAD_HTML=onload.htm&STREAMING_HTML=streaming.htm&NAME=admin&PWD=admin&PIC_SIZE=0
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

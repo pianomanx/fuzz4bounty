@@ -4,3 +4,5 @@
 /installer/index.php?_step=2
 
 /webmail/
+/?_task=login
+/?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1

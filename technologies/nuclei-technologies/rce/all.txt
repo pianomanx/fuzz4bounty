@@ -346,3 +346,10 @@
 /wp-content/plugins/the-events-calendar/readme.txt
 /wp-json/tribe/events/v1/events?per_page=1&status=publish
 /roller-ui/login.rol
+/admin/index.php?module=user/login
+/media/{{filename}}.phar
+/@vite/client
+/@id/__vite-browser-external:{{marker}}%60
+/%3f
+/faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
+/cas/login

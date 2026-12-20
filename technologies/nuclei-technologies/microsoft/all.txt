@@ -41,3 +41,5 @@
 /_layouts/Authenticate.aspx
 /
 /owa/
+
+/%3f

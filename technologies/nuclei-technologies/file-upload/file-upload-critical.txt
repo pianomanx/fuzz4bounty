@@ -16,3 +16,5 @@
 /wp-content/plugins/local-sync/README.txt
 /wp-content/plugins/drag-and-drop-file-upload-for-elementor-forms/readme.txt
 /wp-content/uploads/elementor/forms/temp/{{uploaded_filename}}
+/admin/index.php?module=user/login
+/media/{{filename}}.phar

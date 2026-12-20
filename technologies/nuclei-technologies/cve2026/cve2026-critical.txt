@@ -114,3 +114,17 @@
 /uploads/%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2f%2e%2e%2fetc%2fpasswd
 /wp-content/plugins/the-events-calendar/readme.txt
 /wp-json/tribe/events/v1/events?per_page=1&status=publish
+/admin/index.php?module=user/login
+/media/{{filename}}.phar
+/login.html
+/@vite/client
+/@id/__vite-browser-external:{{marker}}%60
+/api/v2.0/cmdb/system/admin
+/wp-content/plugins/firebox/readme.txt
+/?s=%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D
+/search/%5BfboxNavigationMenu+theme_location%3Dfirebox_nx_check+fallback_cb%3Dprint_r%5D/
+/%3f
+/faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
+/wp-content/plugins/kirki/readme.txt
+/fmi/xml/fmresultset.dtd
+/api/v1/mcp/sse

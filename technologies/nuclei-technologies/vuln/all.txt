@@ -4544,3 +4544,7 @@
 /static/..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 /api/info
 /onboarding
+:4040/jobs/?\
+/api/v1/tenants/current
+/api/v1/consolidated-api/view
+/api/v1/users/features
