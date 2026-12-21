@@ -437,3 +437,4 @@
 /api/system
 /api/info
 /-/static/ui-options.js
+/console

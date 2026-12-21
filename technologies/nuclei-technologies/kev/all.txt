@@ -238,3 +238,7 @@
 /fmi/xml/fmresultset.dtd
 /?_task=login
 /?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

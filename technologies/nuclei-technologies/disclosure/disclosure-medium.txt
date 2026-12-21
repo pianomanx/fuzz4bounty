@@ -85,3 +85,6 @@
 /wp-content/plugins/kirki/readme.txt
 /api/v3.1/faqs
 /api/v4.0/faqs
+/ui/
+/api/v1/main/flows/{{namespace}}/{{flow_id}}
+/api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}

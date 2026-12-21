@@ -338,3 +338,10 @@
 /?rest_route=/storeengine/v1/incoming-webhook
 /?rest_route=/storeengine/v1/webhook
 /parse/classes/_SCHEMA/{{probe}}
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/
+/ui/
+/api/v1/main/flows/{{namespace}}/{{flow_id}}
+/api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}

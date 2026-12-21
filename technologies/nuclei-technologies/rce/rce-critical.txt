@@ -288,3 +288,7 @@
 /faces/pages/public/tableEditor/ajax/getClass().getName().concat(String.valueOf({{num1}}*{{num2}}))
 /admin/index.php?module=user/login
 /media/{{filename}}.phar
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

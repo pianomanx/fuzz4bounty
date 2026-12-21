@@ -2535,3 +2535,10 @@
 /?_task=login
 /?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1
 /parse/classes/_SCHEMA/{{probe}}
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/
+/ui/
+/api/v1/main/flows/{{namespace}}/{{flow_id}}
+/api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}

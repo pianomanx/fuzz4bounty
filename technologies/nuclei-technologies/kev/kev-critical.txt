@@ -146,3 +146,7 @@
 {{endpoints}}
 /api/v2.0/cmdb/system/admin
 /fmi/xml/fmresultset.dtd
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/

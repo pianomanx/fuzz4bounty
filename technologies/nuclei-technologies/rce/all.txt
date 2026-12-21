@@ -353,3 +353,7 @@
 /cas/login
 /admin/index.php?module=user/login
 /media/{{filename}}.phar
+/axis/services
+/axis/servlet/AxisServlet
+/services
+/axis/
