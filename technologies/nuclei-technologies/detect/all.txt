@@ -438,3 +438,4 @@
 /api/info
 /-/static/ui-options.js
 /console
+/@login

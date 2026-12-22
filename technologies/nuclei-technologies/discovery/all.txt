@@ -1522,3 +1522,5 @@
 /wp-content/plugins/unlimited-elements-for-elementor/readme.txt
 /wp-content/plugins/wp-consent-api/readme.txt
 /wp-content/plugins/wp-security-audit-log/readme.txt
+/@login
+/evox/about

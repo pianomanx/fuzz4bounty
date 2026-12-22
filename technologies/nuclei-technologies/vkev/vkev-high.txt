@@ -350,3 +350,4 @@
 /?em_ajax=1&ajaxCalendar=1&calendar_size=large&calendar_event_style=pill&empty_months=0&format={{marker}}%23_CONTACTMETA%7Brich_editing%7D{{marker}}
 /?_task=login
 /?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1
+/wp-login.php

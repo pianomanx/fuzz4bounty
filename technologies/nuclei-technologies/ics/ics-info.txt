@@ -9,3 +9,4 @@
 
 /webstation/
 /broadWeb/bwRoot.asp
+/evox/about

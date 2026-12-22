@@ -1590,3 +1590,5 @@
 /ui/
 /api/v1/main/flows/{{namespace}}/{{flow_id}}
 /api/v1/main/executions/webhook/{{namespace}}/{{flow_id}}/{{randstr}}
+/custom-component-collections.html
+/{{js_bundle}}
