@@ -116,3 +116,4 @@
 /?rest_route=/storeengine/v1/webhook
 /parse/health
 /parse/classes/_SCHEMA/{{probe}}
+/api/rojo

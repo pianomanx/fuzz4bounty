@@ -2545,3 +2545,4 @@
 /lb-faveo/css/faveo-css.css
 /custom-component-collections.html
 /{{js_bundle}}
+/api/rojo
