@@ -1,3 +1,4 @@
 
 /healthz
 :9091/healthz
+/management/config/get?keys=minio.secretAccessKey,minio.s_ecretAccessKey

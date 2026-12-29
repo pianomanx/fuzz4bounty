@@ -109,3 +109,4 @@
 /terraform.rc
 /terraform.tfstate
 /terraform.tfstate.backup
+/management/config/get?keys=minio.secretAccessKey,minio.s_ecretAccessKey

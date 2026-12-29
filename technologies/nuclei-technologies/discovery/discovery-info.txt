@@ -1458,3 +1458,5 @@
 /wp-content/plugins/wp-security-audit-log/readme.txt
 /@login
 /evox/about
+/Login/Index
+/@warpgate

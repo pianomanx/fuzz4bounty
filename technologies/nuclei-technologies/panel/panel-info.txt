@@ -865,3 +865,5 @@
 /app/
 /api/info
 /@login
+/Login/Index
+/@warpgate

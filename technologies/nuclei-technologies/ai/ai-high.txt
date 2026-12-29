@@ -9,3 +9,4 @@
 /api/agents
 
 /api/v1/version
+/management/config/get?keys=minio.secretAccessKey,minio.s_ecretAccessKey

@@ -480,3 +480,4 @@
 /api/auth/health
 /lighter/api/configuration
 /.vscode/mcp.json
+/management/config/get?keys=minio.secretAccessKey,minio.s_ecretAccessKey

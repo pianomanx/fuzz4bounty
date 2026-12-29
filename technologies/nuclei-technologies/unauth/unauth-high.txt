@@ -220,3 +220,4 @@
 /parse/health
 /parse/classes/_SCHEMA/{{probe}}
 /api/rojo
+/management/config/get?keys=minio.secretAccessKey,minio.s_ecretAccessKey

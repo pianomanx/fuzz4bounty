@@ -2,3 +2,4 @@
 /ApplicationStatus
 /
 /indexes
+/ui/
