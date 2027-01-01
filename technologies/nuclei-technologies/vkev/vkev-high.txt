@@ -352,3 +352,4 @@
 /?_task=settings&_action=upload-display&_from=timezone&_file=rcmfile1
 /wp-login.php
 /?rest_route=/woocommerce-gateway-nexi-xpay/googlepay/panonly/1&id=1</script><img%20src=x%20onerror=alert(document.domain)>
+/settings.php

