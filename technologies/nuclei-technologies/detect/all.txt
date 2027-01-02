@@ -441,3 +441,4 @@
 /@login
 /Login/Index
 /@warpgate
+/api/v3/meta

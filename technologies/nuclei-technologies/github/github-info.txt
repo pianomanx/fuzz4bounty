@@ -3,3 +3,4 @@
 /Gemfile
 /Gemfile.lock
 /_config.yml
+/api/v3/meta

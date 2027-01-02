@@ -1027,3 +1027,6 @@
 /horde/util/barcode.php?type=../../../../../../../../../../../etc/./passwd%00
 /portal/displayAPSForm.action?debug=command&expression={{first}}*{{second}}
 /settings.php
+/wp-content/plugins/link-library/readme.txt
+/?rest_route=/wp/v2/pages&search=link-library-addlink&_fields=id
+/?page_id={{pageid}}
